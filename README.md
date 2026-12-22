@@ -2,7 +2,7 @@
 
 Clients, invoices, PDFs and payments in one small Rust program with a web dashboard and sign-in.
 
-![Invoices with their status and what is owed](docs/invoices.jpg)
+![Invoices with their status and what is owed](/docs/invoices.jpg)
 
 ## What it does
 
